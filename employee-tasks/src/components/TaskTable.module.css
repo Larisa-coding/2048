@@ -1,0 +1,109 @@
+.wrap {
+  display: none;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.table th {
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+  background: var(--surface-muted);
+  border-bottom: 1px solid var(--line);
+}
+
+.table td {
+  padding: 14px;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.table tr:last-child td {
+  border-bottom: 0;
+}
+
+.table tbody tr {
+  animation: rise 180ms ease;
+}
+
+.overdue {
+  background: var(--overdue-bg);
+}
+
+.titleCell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+}
+
+.title {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.due {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-variant-numeric: tabular-nums;
+}
+
+.dueOverdue {
+  color: var(--overdue-ink);
+  font-weight: 600;
+}
+
+.hint,
+.today {
+  font-size: 12px;
+  font-weight: 550;
+}
+
+.today {
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.table th:nth-child(1) { width: 34%; }
+.table th:nth-child(2) { width: 20%; }
+.table th:nth-child(3) { width: 16%; }
+.table th:nth-child(4) { width: 16%; }
+.table th:nth-child(5) { width: 14%; }
+
+@media (min-width: 860px) {
+  .wrap {
+    display: block;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
