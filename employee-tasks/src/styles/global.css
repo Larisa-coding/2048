@@ -1,0 +1,99 @@
+:root {
+  color-scheme: light;
+  --bg: #f3f0ea;
+  --surface: #ffffff;
+  --surface-muted: #f7f5f1;
+  --ink: #1e2430;
+  --ink-soft: #5e6772;
+  --line: #e4ddd3;
+  --line-strong: #d5cdc2;
+  --accent: #215e59;
+  --accent-strong: #184743;
+  --accent-soft: #e6f2f0;
+  --new-bg: #eef0f3;
+  --new-ink: #4d5662;
+  --progress-bg: #e7f0fb;
+  --progress-ink: #1d4e8f;
+  --done-bg: #e5f6ec;
+  --done-ink: #1b7a45;
+  --overdue: #b45448;
+  --overdue-bg: #fbf1ef;
+  --overdue-ink: #8d3d36;
+  --overdue-line: #f0d4cf;
+  --shadow: 0 1px 2px rgba(30, 36, 48, 0.04), 0 10px 28px rgba(30, 36, 48, 0.05);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --font: "Inter Variable", Inter, "Segoe UI", sans-serif;
+  --danger: #9d433c;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.45;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

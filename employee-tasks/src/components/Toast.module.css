@@ -1,0 +1,52 @@
+.viewport {
+  position: fixed;
+  z-index: 40;
+  left: 50%;
+  bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: min(360px, calc(100vw - 24px));
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.toast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 12px 12px 14px;
+  background: #1e2430;
+  color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(30, 36, 48, 0.22);
+  pointer-events: auto;
+  animation: toastIn 180ms ease;
+}
+
+.close {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+}
+
+.close:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
